@@ -22,3 +22,7 @@ Documentation showcase only / Vitrine documentaire uniquement.
 
 
 [Portfolio](https://github.com/sgab31) · [Original bilingual documentation](https://github.com/sgab31/sgab31/blob/main/projects/metaxy.md)
+
+## Research and design notes / Recherche et conception
+
+- [Identité, participation et confidentialité](research/identite-et-participation.md) (FR)
