@@ -23,3 +23,24 @@ La version 5.1.1 documente une découverte neutre et une participation facultati
 Évaluer la compréhension de ces choix, la continuité sur différents appareils, la protection des données et les risques d'abus, puis améliorer l'UX et l'UI. Aucun audit indépendant de sécurité ou de confidentialité n'est revendiqué. La note de novembre est historique ; la conformité de chaque mécanisme avec la version publique actuelle reste à vérifier.
 
 Source : notes de conception et de livraison Metaxy. Cette adaptation omet les paramètres opérationnels et les détails internes de sécurité.
+
+## Architecture fonctionnelle
+
+```mermaid
+flowchart LR
+  U[Participant] --> N[Découverte neutre]
+  U --> P[Participation volontaire]
+  P --> I[Identité pseudonyme]
+  P --> A[Agrégation sous conditions]
+  N --> D[Discussions et actions]
+  A --> D
+  D --> H[Modération humaine]
+```
+
+Le socle documenté utilise Next.js/React et PostgreSQL. La séparation des données d'identité et des données de participation répond à des responsabilités distinctes ; elle ne suffit pas à garantir un anonymat absolu. Les publications de résultats doivent être examinées au regard des risques de réidentification et de comparaison d'agrégats dans le temps.
+
+## Parcours et critères de validation
+
+Découvrir une aspiration sans obligation de se prononcer, participer si on le souhaite, puis explorer des convergences et prolonger une réflexion par une contribution ou une expérimentation. Vérifier la compréhension des conditions de publication, la continuité d'identité et la maîtrise des choix de participation. Le bilan de version rapporte des tests unitaires et SQL ainsi que des scènes de démonstration ; les données fictives ne sont pas des chiffres d'usage réel.
+
+[Découvrir le site public](https://metaxy.groups.id/) — l'expérience utilisateur et l'interface visuelle restent évolutives. Source complémentaire : bilan de livraison 5.1.1, 3 décembre 2026.
