@@ -4,6 +4,22 @@
 
 The user experience (UX) and visual interface (UI) are still evolving; this preview is not the final design. The dedicated demo environment is not linked because its availability could not be verified.
 
+## Screenshots / Captures d’écran
+
+Captures réelles de l’aperçu public du 18 décembre 2026 (premier écran, sans modification de l’interface). UX et UI en évolution ; la version mobile est encore optimisée pour un usage sur ordinateur.
+
+Actual screenshots from the public preview, 18 December 2026. UX and UI are evolving; mobile is not yet fully optimized.
+
+![Metaxy — accueil sur ordinateur](assets/screenshots/metaxy-desktop-accueil.webp)
+
+### Suivre les nouveautés sans compte / Following without an account
+
+![Metaxy — page des nouveautés sur ordinateur](assets/screenshots/metaxy-desktop-nouveautes.webp)
+
+### Mobile
+
+<p><img src="assets/screenshots/metaxy-mobile-accueil.webp" alt="Accueil de Metaxy sur mobile, avec avertissement concernant l’optimisation ordinateur" width="290"> <img src="assets/screenshots/metaxy-mobile-nouveautes.webp" alt="Nouveautés de Metaxy sur mobile" width="290"></p>
+
 ## English
 
 A platform for exploring shared aspirations, affinities and collective possibilities. The documented 5.1.1 production deployment dates to 3 December 2026. Features include neutral discovery, optional participation and publication of agreement ranges, public discussions, contributions and experiments, targeted following and RSS. Human moderation and pseudonymous identity are part of the documented design.
